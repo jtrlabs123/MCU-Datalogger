@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "DS1337S") (type "KiCad") (uri "${KIPRJMOD}/Libeary/DS1337S") (options "") (descr ""))
+	(lib (name "ATMEGA328-AU") (type "KiCad") (uri "${KIPRJMOD}/Libeary/ATMEGA328-AU") (options "") (descr ""))
+)
